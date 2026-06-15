@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Previewer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Marked.js for Markdown Parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- DOMPurify for sanitizing HTML -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.0.6/purify.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <h1>Markdown Previewer</h1>
+            <p>Write your markdown on the left, see the magic on the right.</p>
+        </header>
+        
+        <main class="main-content">
+            <div class="pane editor-pane">
+                <div class="pane-header">
+                    <span>Editor</span>
+                    <button id="clear-btn" class="btn">Clear</button>
+                </div>
+                <textarea id="editor" placeholder="Enter markdown here..."></textarea>
+            </div>
+            
+            <div class="pane preview-pane">
+                <div class="pane-header">
+                    <span>Preview</span>
+                </div>
+                <div id="preview" class="markdown-body"></div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
